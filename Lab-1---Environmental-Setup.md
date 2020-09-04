@@ -1,2 +1,1 @@
-# Setting up the Virtual Environment for Remote Learning
-## (https://docs.google.com/document/d/1w9iIjLxGp9tS_4xQez67PPVfGjepWxUH8t7wTHg5lZU/edit?usp=sharing)
+# [Journal Entry](https://docs.google.com/document/d/1u2sFTBr_foPTJhdFAsnbNIGeFe2hXNVNJU3wSt8z1eE/edit?usp=sharing)
