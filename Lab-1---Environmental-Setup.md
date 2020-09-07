@@ -1,1 +1,1 @@
-# [Journal Entry](https://docs.google.com/document/d/1u2sFTBr_foPTJhdFAsnbNIGeFe2hXNVNJU3wSt8z1eE/edit?usp=sharing)
+# original lab (https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit)
