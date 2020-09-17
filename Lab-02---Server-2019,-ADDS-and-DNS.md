@@ -14,11 +14,21 @@ To create a DNS server so each individual hostname does not need to be associate
   * Gateway 10.0.5.2 (Make sure fw01 is running).
   * DNS 10.0.5.2
 * Reboot after the edits
-* Whoami - gives you name of computer
-* Ping - used to test if connection is made
+* whoami - gives you name of computer
+* ping - used to test if connection is made
 
 # **Installing the ADDS Role**
+* When installing the Active Directory Domain Services - select all defaults 
 
+# **Promotion**
+* Configure the server to be primary domain controller for kathryn.local - server manager - flag - promote this server to a domain controller
+* DSRM password created in case there is any error or anything went wrong
+
+# **DNS Error**
+* Error will appear that says DNS server cannot be created - doesn’t matter since it is local domain
+* Log in as DOMAIN admin credentials stored in active directory  not LOCAL admin credentials
+
+# **Adding a DNS Record** 
 
 
 
@@ -28,3 +38,13 @@ To create a DNS server so each individual hostname does not need to be associate
 * At the point of the lab where we use powershell for nslookup and the other commands. I kept getting an error of Unknown Server, but my PTR was setup for both the ad01 and fw01 - I missed a step and did not end up changing the IP address, default gateway, and DNS on the ad01
 * When I set up the password for the admin I did not uncheck the box that said that the password must be changed before signing in. I kept getting an error message that said “the user's password must be changed before signing in”. I had to go under account settings and account password and change the password and uncheck that box.
 * When I tried to connect the wks01 to the domain it would not take the password I had set and my name for my admin was correct. 
+
+# **Vocab Terms**
+* **Domain Administrator:** a user account that can modify information, content, and settings in the active directory. They can create new users, delete them, and controlling what permissions they have
+* **DSRM (Directory Services Restore Mode):** In Windows, it is a safe mode boot option that is there just in case an administrator needs to repair, recover, or restore an active directory database
+* **PTR (Pointer Record):** resolves an IP address to a FQDN (fully-qualified domain name) and are also known as reverse DNS records
+
+# **Works Cited**
+[https://www.ssh.com/iam/user/domain-administrator](https://www.ssh.com/iam/user/domain-administrator)
+[https://searchwindowsserver.techtarget.com/definition/Directory-Services-Restore-Mode-DSRM#:~:text=Directory%20Services%20Restore%20Mode%20(DSRM)%20is%20a%20safe%20mode%20boot,to%20choose%20a%20DSRM%20password.](https://searchwindowsserver.techtarget.com/definition/Directory-Services-Restore-Mode-DSRM#:~:text=Directory%20Services%20Restore%20Mode%20(DSRM)%20is%20a%20safe%20mode%20boot,to%20choose%20a%20DSRM%20password.)
+[https://kb.intermedia.net/article/1317](https://kb.intermedia.net/article/1317)
