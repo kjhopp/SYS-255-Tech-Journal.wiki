@@ -28,7 +28,12 @@ To create a DNS server so each individual hostname does not need to be associate
 * Error will appear that says DNS server cannot be created - doesn’t matter since it is local domain
 * Log in as DOMAIN admin credentials stored in active directory  not LOCAL admin credentials
 
-# **Adding a DNS Record** 
+# **Adding a DNS Record**
+* Server Manager - DNS - DNS Manager
+* Right click kathryn.local - new host (A or AAAA)
+* Add that new host as the fw01 to include it in the domain
+
+
 
 
 
