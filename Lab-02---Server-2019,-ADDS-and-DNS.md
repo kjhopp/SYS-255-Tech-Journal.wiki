@@ -10,7 +10,17 @@ To create a DNS server so each individual hostname does not need to be associate
 # Host and Network Configuration 
 * Under server manager on local server - properties the following information is changed to this:
   * IP Address:  10.0.5.5
-  * 
+  * Netmask: 255.255.255.0
+  * Gateway 10.0.5.2 (Make sure fw01 is running).
+  * DNS 10.0.5.2
+* Reboot after the edits
+* Whoami - gives you name of computer
+* Ping - used to test if connection is made
+
+# **Installing the ADDS Role**
+
+
+
 
 
 
