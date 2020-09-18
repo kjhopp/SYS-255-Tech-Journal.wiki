@@ -33,11 +33,26 @@ To create a DNS server so each individual hostname does not need to be associate
 * Right click kathryn.local - new host (A or AAAA)
 * Add that new host as the fw01 to include it in the domain
 
+# **Reverse DNS**
+* To add new PTR record add new zone on reverse lookup zones and make sure to refresh once done
 
+# **Create Named Domain Users on ad01**
+* Add new user under users on the active directory users and computers under server manager 
+* This will be another user on the admin account for the wks01
+* Add to group domain admins 
 
+# **Preparing wks01 to join yourname.local**
+* Make sure that the wks01 has:
+  * IP address of 10.0.5.100
+  * Default gateway of 10.0.5.2
+* Preferred DNS server is 10.0.5.5
+* wks01 has not joined the domain so it will not be able to be pinged by “fw01” hostname yet
 
-
-
+# **Joining WKS01 to your new domain**
+* Adding to the domain “kathryn”
+* Enter password used for domain and will prompt screen that says welcome to domain kathryn
+* Make sure to restart computer after this
+* Now the wks01 is a part of the domain
 
 # Issues I Had During the Lab
 * At the point of the lab where we use powershell for nslookup and the other commands. I kept getting an error of Unknown Server, but my PTR was setup for both the ad01 and fw01 - I missed a step and did not end up changing the IP address, default gateway, and DNS on the ad01
