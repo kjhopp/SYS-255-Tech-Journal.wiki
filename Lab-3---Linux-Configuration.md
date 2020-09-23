@@ -31,18 +31,30 @@
 * Log into putty and get into the ~ aka the logged-in users home directory
 
 # Sudo Commands
-* 
+* pwd - shows the current working directory
+* cd /home - navigates up to the home directory and lists its contents
+* cd .. - navigates up to the parent directory
+* ls -l - shows list of files and directories
+* man hier - shows manual page showing what each directory in the file hierarchy is used for
+* ~ - shortcut to home directory
+* sudo yum install -y tree -  need sudo to install tree package
+* groups - shows what group the user has been assigned to 
+* sudo -i - allows you to temporarily biome root and have privilege 
+* exit - leave sudo mode
 
-# Sudo commands that I found
-* 
+# History
+* history | head -n 10 - shows first 10 commands in history (can change number)
+* ls -la ~ - shows hidden files
+* Once ssh’ed in to dhcp01-kathryn - sudo ls -la /root - shows bash history
+* clear-history - clears bash history
 
 # Issues I had during the lab:
 I did not run into any major problems with this lab as I did with previous labs, everything ran smoothly, only a few typos here and there, but I realized my mistake almost immediately after.
 
 # Vocab Terms
 * [**PuTTY**](https://www.computerhope.com/jargon/p/putty.htm): software terminal for Windows and Linux and is a user interface used to remote computers with protocols in SSH and Telnet
-* [CentOS](https://www.openlogic.com/blog/what-centos): (Community Enterprise Operating System) a Linux distribution that is often used with Red Hat Enterprise Linux (RHEL)
-* [nmtui](https://www.unixarena.com/2015/04/rhel-7-network-management-nmcli-or-nmtui.html/#:~:text=nmtui%20is%20an%20alternative%20command,doesn't%20require%20graphical%20display.): alternative command to nmcli and uses text user interface and is used to configure network profiles on RHEL
+* [**CentOS**](https://www.openlogic.com/blog/what-centos): (Community Enterprise Operating System) a Linux distribution that is often used with Red Hat Enterprise Linux (RHEL)
+* [**nmtui**](https://www.unixarena.com/2015/04/rhel-7-network-management-nmcli-or-nmtui.html/#:~:text=nmtui%20is%20an%20alternative%20command,doesn't%20require%20graphical%20display.): alternative command to nmcli and uses text user interface and is used to configure network profiles on RHEL
 
 
 
