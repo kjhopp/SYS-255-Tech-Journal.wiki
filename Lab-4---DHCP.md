@@ -43,4 +43,24 @@ Log onto DHCP and then sudo vi /etc/dhcpd.conf
 
 ![image](https://user-images.githubusercontent.com/56058382/94509699-d738e980-01e2-11eb-97fe-0b20845f4a70.png)
 
+# Items Related to DHCP
+* 
+
+# Issues I had during the Lab:
+I had to guess and check to see if what I found online would work for what I needed, but I would up getting to work after tweaking the commands a little bit
+
+# Securing SSH ([source](https://www.youtube.com/watch?v=tKWkCIIAno0&ab_channel=Darren%27sTechTutorials))
+* Once in root - type in visudo
+* Add username kathryn  ALL=(ALL) ALL under Allows people in group wheel to run all commands 
+* esc :wq
+* su kathryn changes to user from root
+* In root - vi  /etc/ssh/sshd_config
+* PermitRootLogin - remove comment and change to no
+* esc :wq
+* restart ssh service - service sshd restart
+* Exit ssh window - ssh kathryn@10.0.5.3
+* Check if sudo commands work there
+* ssh root #10.0.5.3 - should not work (permission denied)
+
+
 
