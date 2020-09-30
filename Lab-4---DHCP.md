@@ -43,9 +43,6 @@ Log onto DHCP and then sudo vi /etc/dhcpd.conf
 
 ![image](https://user-images.githubusercontent.com/56058382/94509699-d738e980-01e2-11eb-97fe-0b20845f4a70.png)
 
-# Items Related to DHCP
-* 
-
 # Issues I had during the Lab:
 I had to guess and check to see if what I found online would work for what I needed, but I would up getting to work after tweaking the commands a little bit
 
